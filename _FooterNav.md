@@ -3,7 +3,7 @@
 |:------------:|:-------------------|
 | [📂 Home](Navigatie) | Dit is dit bestand(de inhoudstafel) |
 | [📄 Docker](_FooterNav#-docker-inhoud) | Dit is de pagina over Docker |
-| [📄 Link4](Bronnen) | Beschrijving van link4 |
+| [📄 Bronnen](Bronnen) | Beschrijving van link4 |
 
 
 
