@@ -1,6 +1,6 @@
 # 1 Docker  📦 
 <p align="center">
-  <img src="fotos/whatIsDocker.jpg" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);" />
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Docker/whatIsDocker.jpg" width="700" />
 </p>
 
 ## 1 Wat is Docker nu eigenlijk?  
@@ -10,8 +10,9 @@ Docker is een open source platform dat het makkelijk maakt om je applicaties te 
 
 Docker wordt steeds populairder. Sinds 2015 is het gebruik van Docker met 25% gestegen onder bedrijven. momenteel gebruiken
 <p align="center">
-  <img src="fotos/DockerBehavior.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Docker/DockerBehavior.png" width="700" />
 </p>
+
 ---
 
 ## 1.2 De drie belangrijkste componenten van Docker  
@@ -48,7 +49,7 @@ Binnen Docker zijn er drie heel belangrijke essentiële onderdelen:
 # 2 Hoe installeer je Docker?
 
 <p align="center">
-  <img src="fotos/dockerFoto.png" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Docker/dockerFoto.png" width="700" />
 </p>
 
 ## 2.1 Docker installeren
@@ -87,7 +88,7 @@ Zorg ervoor dat je de Docker Desktop installer hebt gedownload voordat je begint
 5. Open Docker Desktop en ziezo Docker is geïnstalleerd! 🎉
 
 <p align="center">
-  <img src="fotos/fotoDockerDesktop.png" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Docker/fotoDockerDesktop.png" width="700" />
 </p>
 
 ---
@@ -121,7 +122,7 @@ Via de Terminal:
 4. Na een succesvolle installatie krijg je een bericht in de console dat het proces is voltooid.  🎊
 
 <p align="center">
-  <img src="fotos/dockerConsole.png" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Docker/dockerConsole.png" width="700" />
 </p>
 
 5. Open **Docker Desktop**.  🖥️
@@ -400,7 +401,7 @@ Dat zal ik voor jullie goed uitleggen. Een Dockerflie is eigenlijk een tekstdocu
 Wij hebben als opdracht gekregen om een eigen Dockerfile te maken. Ik heb een simpele dockerfile gemaakt, met daaraan een python file. Wat dit doet, is als je op de website gaat, dat er "Hello World" komt te staan.
 
 <p align="center">
-  <img src="fotos/dockerfile.png" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Docker/dockerfile.png" width="700" />
 </p>
 
 ## 4.2 De Dockerfile 📜
