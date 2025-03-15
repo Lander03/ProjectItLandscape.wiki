@@ -5,6 +5,11 @@
 | [📄 Docker](Navigatie#-docker-inhoud) | Dit is de pagina over Docker |
 | [📄 Link4](Bronnen) | Beschrijving van link4 |
 
+
+
+
+| [📄 Docker](Docker) | Dit is de pagina over Docker |
+
 ## 🐳 Docker Inhoud
 * [1 Wat is Docker nu eigenlijk?](Docker#1-wat-is-docker-nu-eigenlijk)
    * [1.2 De drie belangrijkste componenten van Docker](Docker#12-de-drie-belangrijkste-componenten-van-docker)
