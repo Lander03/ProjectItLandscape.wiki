@@ -2,7 +2,7 @@
 | 📂 **Sectie** | 🔎 **Beschrijving** |
 |:------------:|:-------------------|
 | [📂 Home](Navigatie) | Dit is dit bestand(de inhoudstafel) |
-| [📄 Docker](Docker) | Dit is de pagina over Docker |
+| [📄 Docker](Navigatie#-docker-inhoud) | Dit is de pagina over Docker |
 | [📄 Link4](Bronnen) | Beschrijving van link4 |
 
 ## 🐳 Docker Inhoud
