@@ -212,6 +212,7 @@ In that view you can choose the language you want to use in WordPress. After tha
   <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/WordPress/HomeWordpress.png
   " width="700" />
 </p>
+
 Now you can go to the pages tab on the left, then you clikc on **add page**. Now you can begin your journy for creating awesome websites!🎉
 
 ---
