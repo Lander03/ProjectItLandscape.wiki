@@ -1,32 +1,39 @@
+# 🧭 IT Landscape Navigatie
+
 ## 📋 Inhoudstafel
-| 📂 **Sectie** | 🔎 **Beschrijving** |
-|:------------:|:-------------------|
-| [📂 Home](Navigatie) | Dit is dit bestand(de inhoudstafel) |
-| [📄 Docker](_FooterNav#-docker-inhoud) | Dit is de pagina over Docker |
-| [📄 Bronnen](Bronnen) | Beschrijving van link4 |
 
+| 🏠 **Home**    | [Navigatie](#)     | Hoofdpagina met alle navigatiemogelijkheden |
+| :------------- | :----------------- | :------------------------------------------ |
+| 📚 **Bronnen** | [Bronnen](Bronnen) | Verzameling van alle externe bronnen        |
 
+## 🐳 Docker
 
+|   📂 **Sectie**    |                    🔗 **Link**                    | 🔎 **Beschrijving**                   |
+| :----------------: | :-----------------------------------------------: | :------------------------------------ |
+|  **Hoofdpagina**   |                 [Docker](Docker)                  | Overzicht van Docker                  |
+|  **Installatie**   | [Docker Installatie](#2-hoe-installeer-je-docker) | Stap-voor-stap installatiehandleiding |
+|   **Commando's**   | [Docker Commando's](#3-de-commandos-van-docker-)  | Veelgebruikte Docker commando's       |
+|   **Dockerfile**   |           [Dockerfile](#4-dockerfile-)            | Uitleg en voorbeelden van Dockerfiles |
+| **Docker Compose** |        [Docker Compose](#5-docker-compose)        | Multi-container applicaties beheren   |
+|     **Images**     |          [Docker Images](#31-de-images-)          | Docker images creëren en beheren      |
+|   **Containers**   |   [Docker Containers](#34-conatiner-commands-)    | Werken met containers                 |
+|   **Docker Hub**   |         [Docker Hub](#32-de-docker-hub-)          | Werken met de Docker Hub repository   |
 
-| [📄 Docker](Docker) | Dit is de pagina over Docker |
+## 🌐 WordPress
 
-## 🐳 Docker Inhoud
-* [1 Wat is Docker nu eigenlijk?](Docker#1-wat-is-docker-nu-eigenlijk)
-   * [1.2 De drie belangrijkste componenten van Docker](Docker#12-de-drie-belangrijkste-componenten-van-docker)
-   * [1.3 Waarom Docker gebruiken?](Docker#13-waarom-docker-gebruiken)
-* [2 Hoe installeer je Docker?](Docker#2-hoe-installeer-je-docker)
-   * [2.1 Docker installeren](Docker#21-docker-installeren)
-      * [2.1.1 Download Docker Desktop](Docker#211-download-docker-desktop-)
-   * [2.2 Installatie via de Installer](Docker#22-installatie-via-de-installer-️)
-   * [2.3 Installatie via de Console](Docker#23-installatie-via-de-console-️)
-* [3 De commando's van Docker](Docker#3-de-commandos-van-docker-️)
-   * [3.1 De Images](Docker#31-de-images-)
-   * [3.2 De Docker Hub](Docker#32-de-docker-hub-)
-   * [3.3 Algemene Commands](Docker#33-algemene-commands-️)
-   * [3.4 Container Commands](Docker#34-conatiner-commands-)
-* [4 Dockerfile](Docker#4-dockerfile-)
-   * [4.1 Wat is een Dockerfile?](Docker#41-wat-is-een-dockerfile)
-   * [4.2 De Dockerfile](Docker#42-de-dockerfile-)
-* [5 Docker Compose](Docker#5-docker-compose)
-   * [5.1 Wat is Docker Compose?](Docker#51-wat-is-docker-compose)
-   * [5.2 Docker Compose bestand met uitleg](Docker#52-docker-compose-bestand-met-uitleg)
+|             📂 **Sectie**              |                             🔗 **Link**                              | 🔎 **Beschrijving**                        |
+| :------------------------------------: | :------------------------------------------------------------------: | :----------------------------------------- |
+|            **Hoofdpagina**             |                        [WordPress](WordPress)                        | Overzicht van WordPress                    |
+|          **Waarom WordPress**          |                [Waarom WordPress](#11-why-wordpress-)                | Redenen om WordPress te gebruiken          |
+|           **Hoofdconcepten**           |    [Concepten van WordPress](#12-the-main-concepts-of-wordpress-)    | De belangrijkste concepten van WordPress   |
+|         **Populaire Websites**         |     [Populaire Websites](#13-popular-websites-using-wordpress-)      | Bekende websites die WordPress gebruiken   |
+|        **WordPress met Docker**        |       [WordPress met Docker](#2-using-wordpress-with-docker-)        | WordPress gebruiken met Docker             |
+|            **Installatie**             |         [WordPress Installatie](#21-install-docker-compose-)         | Installatie van WordPress met Docker       |
+|            **Dependencies**            | [WordPress Dependencies](#22-installing-and-reviewing-dependencies-) | Benodigde componenten voor WordPress       |
+|        **Docker Compose Setup**        |     [Docker Compose voor WordPress](#23-creating-the-yml-file-)      | YAML-configuratie voor WordPress           |
+|       **Toegang tot WordPress**        |         [WordPress toegang](#24-the-url-in-the-web-browser-)         | WordPress benaderen in de browser          |
+|             **PhpMyAdmin**             |          [PhpMyAdmin toegang](#25-how-to-acces-phpmyadmin-)          | Toegang tot de database via PhpMyAdmin     |
+|       **Customizing WordPress**        |   [WordPress aanpassen](#26-customizing-and-developing-wordpress-)   | WordPress aanpassen en ontwikkelen         |
+| **Voordelen van WordPress met Docker** |       [Voordelen](#27-the-benefits-of-wordpress-with-docker-)        | Voordelen van WordPress met Docker         |
+|          **Troubleshooting**           |               [Troubleshooting](#28-troubleshooting-)                | Problemen oplossen met WordPress en Docker |
+|             **CV Website**             | [CV Website in WordPress](#3-making-my-own-cv-website-in-wordpress-) | Een CV website maken in WordPress          |
