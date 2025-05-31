@@ -86,11 +86,11 @@ Make sure you have downloaded the Docker Desktop installer before you begin.
 
 ### Steps:
 
-1. Double-click the downloaded **Docker Desktop Installer** file to start the installation. 
-2. A window will appear where you can choose to add a desktop shortcut. 
-3. Click **OK** and wait for Docker to extract all files. 
-4. Once the installation is complete and you see the message **Installation Succeeded**, click **Close**. 
-5. Open Docker Desktop, and voilà, Docker is installed! 
+1. Double-click the downloaded **Docker Desktop Installer** file to start the installation.
+2. A window will appear where you can choose to add a desktop shortcut.
+3. Click **OK** and wait for Docker to extract all files.
+4. Once the installation is complete and you see the message **Installation Succeeded**, click **Close**.
+5. Open Docker Desktop, and voilà, Docker is installed!
 
 <p align="center">
   <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Docker/fotoDockerDesktop.png" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
@@ -161,6 +161,10 @@ I will go over these 4 commands for you. I say 4 because we have already covered
 - **-t** is a tag you give to the image. This can be a name, a name with a version, or a name with a version and a tag.
 - **.** is the directory where the DockerFile is located.
 
+<p align="center">
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Docker/Docker3.1-1.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+</p>
+
 ---
 
 2. This command creates a Docker image from a DockerFile without using the cache.
@@ -172,6 +176,10 @@ I will go over these 4 commands for you. I say 4 because we have already covered
 - **.** is the directory where the DockerFile is located.
 - **–no-cache** is an option that disables the cache. This can be useful if you want to create the image from a modified DockerFile.
 
+<p align="center">
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Docker/Docker3.1-2.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+</p>
+
 ---
 
 3. This command is used to display a list of all Docker images.
@@ -180,6 +188,10 @@ I will go over these 4 commands for you. I say 4 because we have already covered
    ```
 
 - This command shows all Docker images on your computer. You can also use a specific command to search for a particular image, e.g., **docker images -a** to display all images, including unused ones.
+
+<p align="center">
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Docker/Docker3.1-3.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+</p>
 
 ---
 
@@ -191,6 +203,10 @@ I will go over these 4 commands for you. I say 4 because we have already covered
 - **rmi** This means remove.
 - **<image_name>** This is the name of the image you want to remove.
 
+<p align="center">
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Docker/Docker3.1-4.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+</p>
+
 ---
 
 5. This command removes all unused images.
@@ -199,6 +215,10 @@ I will go over these 4 commands for you. I say 4 because we have already covered
    ```
 
 - **prune** This means to trim or remove unused items.
+
+<p align="center">
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Docker/Docker3.1-5.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+</p>
 
 ---
 
@@ -215,6 +235,10 @@ Docker Hub is a platform where you can store and share your own Docker images wi
 - **-u** This is the option for logging in with a username.
 - **<username>** This is your username on Docker Hub.
 
+<p align="center">
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Docker/Docker3.2-1.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+</p>
+
 ---
 
 2. This command is used to upload a Docker image to Docker Hub.
@@ -226,6 +250,10 @@ Docker Hub is a platform where you can store and share your own Docker images wi
 - **<username>** This is your username on Docker Hub.
 - **<image_name>** This is the name of the image you want to upload.
 
+<p align="center">
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Docker/Docker3.2-2.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+</p>
+
 ---
 
 3. This command is used to search for an image on Docker Hub.
@@ -235,6 +263,10 @@ Docker Hub is a platform where you can store and share your own Docker images wi
 
 - **search** This means search.
 - **<image_name>** This is the name of the image you want to search for.
+
+<p align="center">
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Docker/Docker3.2-3.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+</p>
 
 ---
 
@@ -246,34 +278,37 @@ Docker Hub is a platform where you can store and share your own Docker images wi
 - **pull** This means downloading the image.
 - **<image_name>** This is the name of the image you want to download.
 
+<p align="center">
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Docker/Docker3.2-4.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+</p>
+
 ---
 
 ## 3.3 General Commands
 
-1. This command is used to start the Docker Daemon or Docker Engine.
-   ```sh
-   docker -d
-   ```
-
-- **-d** This means the Docker Daemon is started in the background.
-
----
-
-2. This command is used to request help with Docker. You can use **--help** with any subcommand.
+1. This command is used to request help with Docker. You can use **--help** with any subcommand.
    ```sh
    docker --help
    ```
 
 - **--help** This means you want help. You can use this with any subcommand.
 
+<p align="center">
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Docker/Docker3.3-1.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+</p>
+
 ---
 
-3. This command is used to display information.
+2. This command is used to display information.
    ```sh
    docker info
    ```
 
 - **info** This means you want to see information. This provides details about Docker.
+
+<p align="center">
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Docker/Docker3.3-2.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+</p>
 
 ---
 
@@ -289,6 +324,10 @@ Docker Hub is a platform where you can store and share your own Docker images wi
 - **<container_name>** This is the name of the container.
 - **<image_name>** This is the name of the image you want to use.
 
+<p align="center">
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Docker/Docker3.4-1.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+</p>
+
 ---
 
 2. This command is used to start an existing container. This command also publishes the container's ports to the host.
@@ -302,6 +341,10 @@ Docker Hub is a platform where you can store and share your own Docker images wi
 - **<container_port>** This is the port in the container you want to use.
 - **<image_name>** This is the name of the image you want to use.
 
+<p align="center">
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Docker/Docker3.4-2.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+</p>
+
 ---
 
 3. This command is used to run a container in the background.
@@ -312,6 +355,10 @@ Docker Hub is a platform where you can store and share your own Docker images wi
 - **run** This means you want to run a container.
 - **-d** This means you want to run the container in the background.
 - **<image_name>** This is the name of the image you want to use.
+
+<p align="center">
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Docker/Docker3.4-3.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+</p>
 
 ---
 
@@ -324,6 +371,10 @@ Docker Hub is a platform where you can store and share your own Docker images wi
 - **stop** This means you want to stop the container.
 - **<container_name>** This is the name of the container you want to start or stop.
 
+<p align="center">
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Docker/Docker3.4-4.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+</p>
+
 ---
 
 5. This command is used to remove a stopped container.
@@ -333,6 +384,10 @@ Docker Hub is a platform where you can store and share your own Docker images wi
 
 - **rm** This means you want to remove the container.
 - **<container_name>** This is the name of the container you want to remove.
+
+<p align="center">
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Docker/Docker3.4-5.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+</p>
 
 ---
 
@@ -346,6 +401,10 @@ Docker Hub is a platform where you can store and share your own Docker images wi
 - **<container_name>** This is the name of the container you want to open.
 - **sh** This is the shell you want to open.
 
+<p align="center">
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Docker/Docker3.4-6.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+</p>
+
 ---
 
 7. This command is used to view the log files of a specific container.
@@ -357,6 +416,10 @@ Docker Hub is a platform where you can store and share your own Docker images wi
 - **-f** This means you want to view the log files in real-time.
 - **<container_name>** This is the name of the container you want to view.
 
+<p align="center">
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Docker/Docker3.4-7.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+</p>
+
 ---
 
 8. This command provides detailed information about a specific container.
@@ -367,6 +430,10 @@ Docker Hub is a platform where you can store and share your own Docker images wi
 - **inspect** This means you want detailed information about the container.
 - **<container_name>** This is the name of the container you want to inspect.
 
+<p align="center">
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Docker/Docker3.4-8.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+</p>
+
 ---
 
 9. This command displays a list of all Docker containers currently running.
@@ -375,6 +442,10 @@ Docker Hub is a platform where you can store and share your own Docker images wi
    ```
 
 - **ps** This means you want a list of all running containers.
+
+<p align="center">
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Docker/Docker3.4-9.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+</p>
 
 ---
 
@@ -387,6 +458,10 @@ docker ps --all
 - **ps** This means you want a list of all containers.
 - **--all** This means you want to see all containers.
 
+<p align="center">
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Docker/Docker3.4-10.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+</p>
+
 ---
 
 11. This command is used to view the resource usage statistics of active Docker containers.
@@ -398,7 +473,9 @@ docker container stats
 - **container** This means you are referring to the containers.
 - **stats** This means you want to view the statistics.
 
----
+<p align="center">
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Docker/Docker3.4-11.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+</p>
 
 ---
 
