@@ -1,8 +1,10 @@
 # IT Landscape Project - Home
 
 <p align="center">
-  <img src="fotos/Home/Home.jpg" width="600" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Home/Home.jpg" width="600" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
 </p>
+
+
 
 ## Welcome to My IT Landscape Project
 
