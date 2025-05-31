@@ -11,7 +11,7 @@ MongoDB is a source-available, cross-platform, document-oriented database progra
 MongoDB has become increasingly popular. Since its release in 2009, MongoDB has grown to become one of the most widely used NoSQL databases worldwide.
 
 <p align="center">
-  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/mongoDB/mongoDBArchitecture.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/mongoDB/MongoDBArchitecture.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
 </p>
 
 ---
