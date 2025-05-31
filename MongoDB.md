@@ -11,7 +11,7 @@ MongoDB is a source-available, cross-platform, document-oriented database progra
 MongoDB has become increasingly popular. Since its release in 2009, MongoDB has grown to become one of the most widely used NoSQL databases worldwide.
 
 <p align="center">
-  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/MongoDB/mongoDBArchitecture.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/mongoDB/mongoDBArchitecture.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
 </p>
 
 ---
@@ -134,7 +134,7 @@ docker ps
 ```
 
 <p align="center">
-  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/MongoDB/MongoDbStartCommands.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/mongoDB/MongoDbStartCommands.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
 </p>
 
 # Docker Commands for MongoDB 🐳
@@ -151,27 +151,27 @@ docker ps
 | `docker logs mongodb`    | Shows the logs of the MongoDB container                                 |
 
 <p align="center">
-  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/MongoDB/DockerPs.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/mongoDB/DockerPs.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
 </p>
 
 <p align="center">
-  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/MongoDB/DockerStop.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/mongoDB/DockerStop.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
 </p>
 
 <p align="center">
-  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/MongoDB/DockerStart.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/mongoDB/DockerStart.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
 </p>
 
 <p align="center">
-  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/MongoDB/DockerRestart.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/mongoDB/DockerRestart.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
 </p>
 
 <p align="center">
-  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/MongoDB/DockerRm.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/mongoDB/DockerRm.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
 </p>
 
 <p align="center">
-  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/MongoDB/DockerLogs.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/mongoDB/DockerLogs.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
 </p>
 
 # Installation of management tools 🛠️
@@ -219,10 +219,10 @@ Then, if you did all above, you can access Mongo Express by going to `http://loc
 If you go to the localohst in your browser, you will need to login with the credentials you set in the docker-compose.yml file, which are `admin` as username and `pass` as password.
 
 <p align="center">
-  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/MongoDB/MongoDbLogin.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/mongoDB/MongoDbLogin.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
 </p>
 <p align="center">
-  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/MongoDB/MongoDbExpress.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/mongoDB/MongoDbExpress.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
 </p>
 
 ---
@@ -246,8 +246,8 @@ docker cp mongodb:/data/backup ./backup
 ```
 
 <p align="center">
-  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/MongoDB/MongoDbDump.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/mongoDB/MongoDbDump.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
 </p>
 <p align="center">
-  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/MongoDB/MongoDbBack.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/mongoDB/MongoDbBack.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
 </p>
