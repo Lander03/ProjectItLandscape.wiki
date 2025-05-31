@@ -1,468 +1,502 @@
-# 1 Docker  📦 
+# 1 Docker
+
 <p align="center">
-  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Docker/whatIsDocker.jpg" width="700" />
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Docker/whatIsDocker.jpg" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);" />
 </p>
 
-## 1 Wat is Docker nu eigenlijk?  
+## 1 What is Docker?
 
-Docker is een open source platform dat het makkelijk maakt om je applicaties te ontwikkelen in containers. Deze containers zorgen ervoor dat je projecten die erin zitten in een geisoleerde omgeving werken. Het maakt niet uit welke besturingssysteem je gebruikt, want dat wordt allemaal meegegeven in de container
+Docker is an open-source platform that makes it easy to develop your applications in containers. These containers ensure that your projects run in an isolated environment. It doesn't matter which operating system you use because everything is included in the container.
 
+Docker is becoming increasingly popular. Since 2015, the use of Docker has increased by 25% among companies. Currently, it is widely used.
 
-Docker wordt steeds populairder. Sinds 2015 is het gebruik van Docker met 25% gestegen onder bedrijven. momenteel gebruiken
 <p align="center">
-  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Docker/DockerBehavior.png" width="700" />
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Docker/DockerBehavior.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
 </p>
 
 ---
 
-## 1.2 De drie belangrijkste componenten van Docker  
+## 1.2 The three main components of Docker
 
-Binnen Docker zijn er drie heel belangrijke essentiële onderdelen:  
+Within Docker, there are three very important essential components:
 
 - **Dockerfile** 📝  
-  Een Dockerfile kan je vergelijken met het DNA van een applicatie. Deze bevat de instructies/code voor het maken van een image.  
+  A Dockerfile can be compared to the DNA of an application. It contains the instructions/code for creating an image.
 
 - **Image** 📷  
-  Een image is een kant-en-klaar softwarepakket met alle afhankelijkheden. Vanuit een image kunnen meerdere containers worden gestart.  
+  An image is a ready-to-use software package with all dependencies. Multiple containers can be started from an image.
 
 - **Container** 📦  
-  Een container is een draaiende instantie van een image. Containers zijn lichtgewicht en geïsoleerd.  
+  A container is a running instance of an image. Containers are lightweight and isolated.
 
 ---
 
-## 1.3 Waarom Docker gebruiken?  
+## 1.3 Why use Docker?
 
-### ✅ Voordelen  
-✔ **Tijdbesparing** – Developers kunnen snel en eenvoudig een consistente ontwikkelomgeving opzetten.  
-✔ **Samenwerking** – Teams kunnen eenvoudig dezelfde configuratie delen.  
-✔ **Ruimtebesparing** – Je hoeft geen zware afhankelijkheden lokaal te installeren.  
+### ✅ Advantages
 
-### ❌ Nadelen  
-❌ **Steile leercurve** – Docker kan lastig zijn om te leren voor beginners.  
-❌ **Geen GUI-ondersteuning** – Docker is primair bedoeld voor backend-processen.  
-❌ **Command-line based** – Werken met Docker vereist kennis van terminal-commando’s.  
+✔ **Time-saving** – Developers can quickly and easily set up a consistent development environment.  
+✔ **Collaboration** – Teams can easily share the same configuration.  
+✔ **Space-saving** – You don't need to install heavy dependencies locally.
+
+### ❌ Disadvantages
+
+❌ **Steep learning curve** – Docker can be challenging for beginners.  
+❌ **No GUI support** – Docker is primarily intended for backend processes.  
+❌ **Command-line based** – Working with Docker requires knowledge of terminal commands.
 
 ---
 
 ---
 
-# 2 Hoe installeer je Docker?
+# 2 How to install Docker?
 
 <p align="center">
-  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Docker/dockerFoto.png" width="700" />
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Docker/dockerFoto.png" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
 </p>
 
-## 2.1 Docker installeren
+## 2.1 Installing Docker
 
-Er zijn verschillende manieren om Docker te installeren. In deze documentatie leg ik stap voor stap uit hoe je Docker kunt installeren. Heel belangrijk dat ik enkel uitleg hoe je dit kan doen op een windows-systeem. 
-Voor Windows gebruiken we **Docker Desktop**.
+There are several ways to install Docker. In this documentation, I will explain step by step how to install Docker. It is important to note that I will only explain how to do this on a Windows system.  
+For Windows, we use **Docker Desktop**.
 
-Docker Desktop kan op twee manieren worden geïnstalleerd:
-1. Via de Installer
-2. Via de Console
+Docker Desktop can be installed in two ways:
 
-Beide methoden worden hieronder uitgelegd.
+1. Via the Installer
+2. Via the Console
+
+Both methods are explained below.
 
 ---
 
-## 2.1.1 Download Docker Desktop 📥
+## 2.1.1 Download Docker Desktop
 
-Voordat we Docker kunnen installeren, moeten we Docker Desktop downloaden. Dit bestand is nodig voor zowel de installatie via de Installer als via de Console.
+Before we can install Docker, we need to download Docker Desktop. This file is required for both installation methods.
 
-Je kunt Docker Desktop downloaden via de officiële website:
+You can download Docker Desktop from the official website:  
 👉 [Docker Desktop download](https://www.docker.com/101-tutorial/)
 
-Klik op de link en vervolgens op **Download Docker Desktop**.
+Click the link and then click **Download Docker Desktop**.
 
 ---
 
-## 2.2 Installatie via de Installer  🛠️
+## 2.2 Installation via the Installer
 
-Zorg ervoor dat je de Docker Desktop installer hebt gedownload voordat je begint.
+Make sure you have downloaded the Docker Desktop installer before you begin.
 
-### Stappen:
-1. Dubbelklik op het gedownloade **Docker Desktop Installer** bestand om de installatie te starten. 🖱️ 
-2. Er verschijnt een venster waarin je kunt kiezen of je een desktop shortcut wilt toevoegen. 📋
-3. Klik op **OK** en wacht tot Docker alle bestanden heeft uitgepakt.⏳
-4. Zodra de installatie is voltooid en je het bericht **Installation Succeeded** ziet, klik je op **Close**.✅
-5. Open Docker Desktop en ziezo Docker is geïnstalleerd! 🎉
+### Steps:
+
+1. Double-click the downloaded **Docker Desktop Installer** file to start the installation. 
+2. A window will appear where you can choose to add a desktop shortcut. 
+3. Click **OK** and wait for Docker to extract all files. 
+4. Once the installation is complete and you see the message **Installation Succeeded**, click **Close**. 
+5. Open Docker Desktop, and voilà, Docker is installed! 
 
 <p align="center">
-  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Docker/fotoDockerDesktop.png" width="700" />
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Docker/fotoDockerDesktop.png" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
 </p>
 
 ---
 
-## 2.3 Installatie via de Console 🖥️
+## 2.3 Installation via the Console
 
-Ook voor deze methode moet je eerst de Docker Desktop installer downloaden.
+For this method, you also need to download the Docker Desktop installer first.
 
-### Stappen:
-1. Open de **Command Prompt** (cmd) of **PowerShell**.
-2. Navigeer naar de map waar de Docker Desktop Installer is opgeslagen met het commando:
-    
+### Steps:
+
+1. Open the **Command Prompt** (cmd) or **PowerShell**.
+2. Navigate to the folder where the Docker Desktop Installer is stored using the command:
+
    ```sh
    cd Downloads
    ```
 
-
-3. Dit commando moet je uitvoeren om Docker Desktop te installeren:
-Via de Terminal:
+3. Execute this command to install Docker Desktop:  
+   Via the Terminal:
    ```sh
    "Docker Desktop Installer.exe" install
    ```
-    Via PowerShell:
+   Via PowerShell:
    ```sh
    Start-Process 'Docker Desktop Installer.exe' -Wait install
    ```
-   Via de windows command prompt:
+   Via the Windows Command Prompt:
    ```sh
    start /w "" "Docker Desktop Installer.exe" install
    ```
-4. Na een succesvolle installatie krijg je een bericht in de console dat het proces is voltooid.  🎊
+4. After a successful installation, you will see a message in the console indicating the process is complete.
 
 <p align="center">
-  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Docker/dockerConsole.png" width="700" />
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Docker/dockerConsole.png" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
 </p>
 
-5. Open **Docker Desktop**.  🖥️
-6. Kies of je een desktop shortcut wilt en klik op **Verder**. ➡️
-7. Klik op **Close** en start Docker opnieuw op.  🔄
-
----
----
-
-# 3 De commando's van Docker 🖥️
-
-
-Je kan de Docker commands opverdelen in 5 soorten.
-
-1. De installatie
-2. De images
-3. Docker hub
-4. Algemene COmmands
-5. Containers
-
-Ik ga voor jullie over deze 4 commands gaan. Ik zeg 4, omdat we de installatie hierboven al hebben gezien. Als u niet meer goed weet hoe dat je dat moet doen, ga gerust nog eens kijken.
-
-## 3.1 De Images 📷
-
----
-1. Dit eerste commando is om een Docker image te maken vanaf een DockerFile.
-  ```sh
-  docker build -t my-image .
-  ```
-
-- **-t** is een tag die je aan de image geeft. Dit kan een naam zijn,
-een naam met een versie, of een naam met een versie en een tag.
-
-- **.** is de directory waar de DockerFile zich bevindt.
+5. Open **Docker Desktop**.
+6. Choose whether you want a desktop shortcut and click **Next**.
+7. Click **Close** and restart Docker.
 
 ---
 
-2. Dit is om een Docker image te maken vanuit een DockerFile zonder de cache.
-```sh
-docker build -t <image_name> . –no-cache
-```
+---
 
-- **<image_name>** Dit is de naam van de image die je wilt maken.
-- **.** is de directory waar de DockerFile zich bevindt.
-- **–no-cache** is een optie die de cache uitschakelt. Dit kan handig zijn als je de image wilt maken van een DockerFile dat je hebt aangepast.
+# 3 Docker Commands
+
+Docker commands can be divided into 4 categories:
+
+1. Images
+2. Docker Hub
+3. General Commands
+4. Containers
+
+I will go over these 4 commands for you. I say 4 because we have already covered the installation above. If you're unsure how to do it, feel free to review it again.
+
+## 3.1 Images
 
 ---
 
-3. Dit commando wordt gebruikt om een lijst van alle Docker images te laten zien
+1. This first command is to create a Docker image from a DockerFile.
+   ```sh
+   docker build -t my-image .
+   ```
 
-```sh
-docker images
-```
-- Dit commando laat alle Docker images zien die op je computer zijn. Je kunt ook een speciaal commando gebruiken om een specifieke image te zoeken. Bijvoorbeeld: **docker images -a** om alle images te laten zien, inclusief de niet-gebruikte images.
-
----
-
-4. Dit  commando is om een Docker image te verwijderen.
-
-```sh
-docker rmi <image_name>
-```
-
-- **rmi** Dit betekent verwijderen.
-- **<image_name>** Dit is de naam van de image die je wilt verwijderen.
+- **-t** is a tag you give to the image. This can be a name, a name with a version, or a name with a version and a tag.
+- **.** is the directory where the DockerFile is located.
 
 ---
 
-5. Dit is om alle images die je niet gebruikt te verwijderen.
+2. This command creates a Docker image from a DockerFile without using the cache.
+   ```sh
+   docker build -t <image_name> . –no-cache
+   ```
 
-```sh
-docker image prune
-```
-
-- **prune** Dit betekent afknippen of verwijderen van iets dat niet is gebruikt.
-
----
-## 3.2 De Docker Hub 🌐
-Docker hub is een platform waar je je eigen Docker images kunt opslaan en delen met anderen. Je kunt ook images van anderen downloaden en gebruiken. Om Docker Hub te gebruiken moet je eerst een account aanmaken. Daarna kun je je eigen images uploaden en downloaden van images van anderen.
-
-1. Dit commando wordt gebruikt voor het inloggen in Docker
-
-```sh
-docker login -u <username>
-```
-
-- **login** Dit betekent inloggen.
-- **-u** Dit is de optie voor het inloggen met een gebruikersnaam.
-- **<username>** Dit is de naam van je gebruikersnaam op Docker Hub.
+- **<image_name>** This is the name of the image you want to create.
+- **.** is the directory where the DockerFile is located.
+- **–no-cache** is an option that disables the cache. This can be useful if you want to create the image from a modified DockerFile.
 
 ---
 
-2. Dit commando wordt gebruikt om een Docker image te uploaden naar Docker Hub.
+3. This command is used to display a list of all Docker images.
+   ```sh
+   docker images
+   ```
 
-```sh
-docker push <username>/<image_name>
-```
-
-- **push** Dit betekent dat je de image upload.
-- **<username>** Dit is de naam van je gebruikersnaam op Docker Hub.
-- **<image_name>** Dit is de naam van de image die je wilt uploaden.
+- This command shows all Docker images on your computer. You can also use a specific command to search for a particular image, e.g., **docker images -a** to display all images, including unused ones.
 
 ---
 
-3. Dit commando wordt gebruikt om een image te zoeken in de Docker Hub.
+4. This command is used to remove a Docker image.
+   ```sh
+   docker rmi <image_name>
+   ```
 
-```sh
-docker search <image_name>
-```
-
-- **search** Dit betekent zoeken.
-- **<image_name>** Dit is de naam van de image die je wilt zoeken.
-
----
-
-4. Dit commando wordt gebruikt om een image te downloaden van Docker Hub.
-
-```sh
-docker pull <image_name>
-```
-
-- **pull** Dit betekent dat je de image download.
-- **<image_name>** Dit is de naam van de image die je wilt downloaden.
+- **rmi** This means remove.
+- **<image_name>** This is the name of the image you want to remove.
 
 ---
 
-## 3.3 Algemene Commands ⚙️
+5. This command removes all unused images.
+   ```sh
+   docker image prune
+   ```
 
-1. Dit commando wordt gebruikt om de Docker Daemon ofwel de Docker Engine te starten.
-```sh
-docker -d
-```
-- **-d** Dit betekent dat de Docker Daemon in de achtergrond wordt gestart
-
----
-
-2. Dit commando wordt gebruikt om help te vragen met DOcker. Je kan **-help** op elk subcommando gebruiken.
-
-```sh
-docker --help
-```
-- **--help** Dit betekent dat je help wilt. Je kan dit op elk subcommand
-
---- 
-
-3. Dit commando wordt gebruikt om de info te laten zien.
-
-```sh
-docker info
-```
-
-- **info** Dit betekent dat je de info wilt zien. Dit geeft je informatie over
+- **prune** This means to trim or remove unused items.
 
 ---
 
+## 3.2 Docker Hub 🌐
 
-## 3.4 Conatiner Commands 📦
+Docker Hub is a platform where you can store and share your own Docker images with others. You can also download and use images from others. To use Docker Hub, you need to create an account first. After that, you can upload your own images and download images from others.
 
-1. Dit commando wordt gebruikt om een nieuwe container te maken vanuit een image. Je kan **-it** gebruiken om een interactieve shell te maken.
-```sh
-docker run --name <container_name> <image_name>
-```
-- **run** Dit betekent dat je een nieuwe container wilt maken.
-- **--name** Dit betekent dat je de container een naam wilt geven.
-- **<container_name>** Dit is de naam van de container.
-- **<image_name>** Dit is de naam van de image die je wilt gebruiken.
+1. This command is used to log in to Docker.
+   ```sh
+   docker login -u <username>
+   ```
 
----
-2. Dit commando wordt gebruikt om een bestaande container te starten. Dit commando publisht ook de container zijn ports naar de host.
-
-```sh
-docker run -p <host_port>:<container_port> <image_name>
-```
-- **run** Dit betekent dat je een bestaande container wilt starten.
-- **-p** Dit betekent dat je de ports wilt publiceren.
-- **<host_port>** Dit is de poort op de host die je wilt gebruiken  
-- **<container_port>** Dit is de poort in de container die je wilt gebruiken
-- **<image_name>** Dit is de naam van de image die je wilt gebruiken.
+- **login** This means log in.
+- **-u** This is the option for logging in with a username.
+- **<username>** This is your username on Docker Hub.
 
 ---
-3. Dit commando wordt gebruikt om een container te runnen in de background.
 
-```sh
-docker run -d <image_name>
-```
+2. This command is used to upload a Docker image to Docker Hub.
+   ```sh
+   docker push <username>/<image_name>
+   ```
 
-- **run** Dit betekent dat je een container wilt runnen.
-- **-d** Dit betekent dat je de container in de background wilt runnen.
-- **<image_name>** Dit is de naam van de image die je wilt gebruiken.
----
-4. Dit commando wordt gebruikt om een container te starten of te stoppen.
-
-```sh
-docker start|stop <container_name>
-```
-
-- **start** Dit betekent dat je de container wilt starten.
-- **stop** Dit betekent dat je de container wilt stoppen.
-- **<container_name>** Dit is de naam van de container die je wilt starten of
----
-5. Dit commando wordt gebruikt om een gestopte container te verwijderen.
-
-```sh
-docker rm <container_name>
-```
-
-- **rm** Dit betekent dat je de container wilt verwijderen.
-- **<container_name>** Dit is de naam van de container die je wilt verwijder
----
-6. Dit commando wordt gebruikt om een shell te openen in een container die aan het runnen is.
-
-```sh
-docker exec -it <container_name> sh
-```
-
-- **exec** Dit betekent dat je een commando wilt uitvoeren in een best
-- **-it** Dit betekent dat je een interaktieve shell wilt openen.
-- **<container_name>** Dit is de naam van de container die je wilt openen.
-- **sh** Dit is de shell die je wilt openen.
----
-7. Dit commando wordt gebruikt om de logbestanden van een specifieke container te bekijken.
-
-```sh
-docker logs -f <container_name>
-```
-
-- **logs** Dit betekent dat je de logbestanden wilt bekijken.
-- **-f** Dit betekent dat je de logbestanden in real-time wilt bekijken.
-- **<container_name>** Dit is de naam van de container die je wilt bekijken.
----
-8. Dit commando geeft gedetailleerd info over een specifieke container.
-
-```sh
-docker inspect <container_name>
-```
-
-- **inspect** Dit betekent dat je gedetailleerd info wilt krijgen over de container.
-- **<container_name>** Dit is de naam van de container die je wilt inspecteren.
+- **push** This means uploading the image.
+- **<username>** This is your username on Docker Hub.
+- **<image_name>** This is the name of the image you want to upload.
 
 ---
-9. Dit commando geeft een lijst weer van alle Docker containers die op dit moment aan het runnen zijn.
 
-```sh
-docker ps
-```
+3. This command is used to search for an image on Docker Hub.
+   ```sh
+   docker search <image_name>
+   ```
 
-- **ps** Dit betekent dat je een lijst wilt krijgen van alle containers die aan het runnen zijn.
+- **search** This means search.
+- **<image_name>** This is the name of the image you want to search for.
+
 ---
 
-10. Dit commando geeft een lijst weer van alle Docker containers die ooit zijn aangemaakt
+4. This command is used to download an image from Docker Hub.
+   ```sh
+   docker pull <image_name>
+   ```
+
+- **pull** This means downloading the image.
+- **<image_name>** This is the name of the image you want to download.
+
+---
+
+## 3.3 General Commands
+
+1. This command is used to start the Docker Daemon or Docker Engine.
+   ```sh
+   docker -d
+   ```
+
+- **-d** This means the Docker Daemon is started in the background.
+
+---
+
+2. This command is used to request help with Docker. You can use **--help** with any subcommand.
+   ```sh
+   docker --help
+   ```
+
+- **--help** This means you want help. You can use this with any subcommand.
+
+---
+
+3. This command is used to display information.
+   ```sh
+   docker info
+   ```
+
+- **info** This means you want to see information. This provides details about Docker.
+
+---
+
+## 3.4 Container Commands
+
+1. This command is used to create a new container from an image. You can use **-it** to create an interactive shell.
+   ```sh
+   docker run --name <container_name> <image_name>
+   ```
+
+- **run** This means you want to create a new container.
+- **--name** This means you want to give the container a name.
+- **<container_name>** This is the name of the container.
+- **<image_name>** This is the name of the image you want to use.
+
+---
+
+2. This command is used to start an existing container. This command also publishes the container's ports to the host.
+   ```sh
+   docker run -p <host_port>:<container_port> <image_name>
+   ```
+
+- **run** This means you want to start an existing container.
+- **-p** This means you want to publish the ports.
+- **<host_port>** This is the port on the host you want to use.
+- **<container_port>** This is the port in the container you want to use.
+- **<image_name>** This is the name of the image you want to use.
+
+---
+
+3. This command is used to run a container in the background.
+   ```sh
+   docker run -d <image_name>
+   ```
+
+- **run** This means you want to run a container.
+- **-d** This means you want to run the container in the background.
+- **<image_name>** This is the name of the image you want to use.
+
+---
+
+4. This command is used to start or stop a container.
+   ```sh
+   docker start|stop <container_name>
+   ```
+
+- **start** This means you want to start the container.
+- **stop** This means you want to stop the container.
+- **<container_name>** This is the name of the container you want to start or stop.
+
+---
+
+5. This command is used to remove a stopped container.
+   ```sh
+   docker rm <container_name>
+   ```
+
+- **rm** This means you want to remove the container.
+- **<container_name>** This is the name of the container you want to remove.
+
+---
+
+6. This command is used to open a shell in a running container.
+   ```sh
+   docker exec -it <container_name> sh
+   ```
+
+- **exec** This means you want to execute a command in a container.
+- **-it** This means you want to open an interactive shell.
+- **<container_name>** This is the name of the container you want to open.
+- **sh** This is the shell you want to open.
+
+---
+
+7. This command is used to view the log files of a specific container.
+   ```sh
+   docker logs -f <container_name>
+   ```
+
+- **logs** This means you want to view the log files.
+- **-f** This means you want to view the log files in real-time.
+- **<container_name>** This is the name of the container you want to view.
+
+---
+
+8. This command provides detailed information about a specific container.
+   ```sh
+   docker inspect <container_name>
+   ```
+
+- **inspect** This means you want detailed information about the container.
+- **<container_name>** This is the name of the container you want to inspect.
+
+---
+
+9. This command displays a list of all Docker containers currently running.
+   ```sh
+   docker ps
+   ```
+
+- **ps** This means you want a list of all running containers.
+
+---
+
+10. This command displays a list of all Docker containers ever created.
+
 ```sh
 docker ps --all
 ```
 
-- **ps** Dit betekent dat je een lijst wilt krijgen van alle containers die aan het runnen zijn.
-- **--all** Dit betekent dat je alle containers wilt zien
+- **ps** This means you want a list of all containers.
+- **--all** This means you want to see all containers.
+
 ---
 
-11. Deze command wordt gebruikt om de resource gebruik statistieken van actieve Docker containers te bekijken.
+11. This command is used to view the resource usage statistics of active Docker containers.
+
 ```sh
 docker container stats
 ```
 
-- **container** Dit betekent dat je het over de containers hebt.
-- **stats** Dit betekent dat je de statistieken wilt bekijken.
-
+- **container** This means you are referring to the containers.
+- **stats** This means you want to view the statistics.
 
 ---
+
 ---
-# 4 Dockerfile 📁
 
-## 4.1 Wat is een Dockerfile?
-Zoals we allemaal nu al weten, hebben we een Dockerfile nodig om een Docker container te bouwen, of eerlijk een Image. Maar wat is een Dockerfile precies?
-Dat zal ik voor jullie goed uitleggen. Een Dockerflie is eigenlijk een tekstdocument waarin instructies staan voor het bouwen van Docker images. Het is een soort recept voor het bouwen van een Docker image. Docker zal dit bestand automatisch lezen, en zal aan de hand daarvan de instructies uitvoeren om een Docker image te bouwen. Het is dus een soort script, maar dan voor Docker.
+# 4 Dockerfile
 
-Wij hebben als opdracht gekregen om een eigen Dockerfile te maken. Ik heb een simpele dockerfile gemaakt, met daaraan een python file. Wat dit doet, is als je op de website gaat, dat er "Hello World" komt te staan.
+## 4.1 What is a Dockerfile?
+
+As we all know by now, we need a Dockerfile to build a Docker container, or more accurately, an image. But what exactly is a Dockerfile?  
+Let me explain it clearly. A Dockerfile is essentially a text document containing instructions for building Docker images. It's like a recipe for creating a Docker image. Docker will automatically read this file and execute the instructions to build a Docker image. So, it's like a script, but for Docker.
+
+We were tasked with creating our own Dockerfile. I created a simple Dockerfile with a Python file. What this does is display "Hello World" on the website.
 
 <p align="center">
-  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Docker/dockerfile.png" width="700" />
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Docker/dockerfile.png" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
 </p>
 
-## 4.2 De Dockerfile 📜
-Ik ga nu de Dockerfile stap voor stap uitleggen.
+## 4.2 The Dockerfile
+
+I will now explain the Dockerfile step by step.
 
 ---
-Als eerste lijn heb ik deze code
+
+The first line of code is:
+
 ```sh
 FROM python:3.9-slim
 ```
-Dit wilt zeggen dat we de officiële Python image gebruiken als de basis van de image.
+
+This means we are using the official Python image as the base of the image.
 
 ---
-Op mijn 2de lijn code staat:
+
+The second line of code is:
+
 ```sh
 WORKDIR /app
 ```
-Dit is om de directory in te stellen.
+
+This sets the working directory.
 
 ---
-Daarna heb ik dit:
+
+Next, we have:
+
 ```sh
 COPY requirements.txt .
 ```
-Dit is om de requirements van de requirements.txt te kopieren naar de container.
+
+This copies the requirements from the requirements.txt file to the container.
 
 ---
-Als dat gedaan is, dan hebben we dit:
+
+After that, we have:
+
 ```sh
 RUN pip install --no-cache-dir -r requirements.txt
 ```
-Dit zorgt er eigenlijk voor dat de vereisten die we daarnet gekopieerd hebben, dat deze worden gedownload.
+
+This ensures that the requirements we just copied are downloaded.
 
 ---
-Dan hebben we als voorlaatste regel:
+
+The penultimate line is:
+
 ```sh
 COPY . .
 ```
-Dit kopieerd de rest van de applicatie naar de container. Dus dit kopieerd alle andere files waar we in hebben gecodeerd.
+
+This copies the rest of the application to the container. So, it copies all other files we have coded in.
 
 ---
-Dan hebben we als aller laatste lijn code dit:
+
+The very last line of code is:
+
 ```sh
 CMD ["python", "app.py"]
 ```
-Dit stelt het commando in dat moet worden uitgevoerd bij het starten van de container. In dit geval is dat app.py
+
+This sets the command to be executed when the container starts. In this case, it's app.py.
 
 ---
+
 ---
+
 # 5 Docker Compose
 
-## 5.1 Wat is Docker Compose?
-Docker compose is eigenlijk een tool die je helpt om meerdere Docker containers te beheren en te configureren. Docker compose bestaat uit een yaml file. Daarin wordt de configuratie van de containers dan geconfigureert.
-je kan veel met Docker Compose doen, hier zijn een paar voorbeelden
-- Je kan meerdere containers defeniëren en configureren
-- Je kan containers opstarten en stoppen
-- wat ook heel handig is, is dat je containers kan laten communiceren met elkaar
+## 5.1 What is Docker Compose?
 
-## 5.2 Docker Compose bestand met uitleg
+Docker Compose is essentially a tool that helps you manage and configure multiple Docker containers. Docker Compose consists of a YAML file where the configuration of the containers is defined.  
+You can do a lot with Docker Compose; here are a few examples:
 
-Ik heb een voorbeeld van een Docker Compose bestand gemaakt. Ik zal eerst heel het bestand geven, en zal het daarna uitleggen.
+- You can define and configure multiple containers.
+- You can start and stop containers.
+- What's also very handy is that you can enable communication between containers.
+
+## 5.2 Docker Compose file with explanation
+
+I created an example of a Docker Compose file. I will first provide the entire file and then explain it.
 
 ```sh
 version: '3.8'
@@ -489,12 +523,12 @@ volumes:
   mongo_data:
 ```
 
-Als eerste staat er `version: '3.8'`. Dit zegt Docker Compose, dit is welke versie van Docker Compose we gebruiken.
+The first line is `version: '3.8'`. This tells Docker Compose which version of Docker Compose we are using.
 
-We hebben dan de lijn `services:`, hierin worden de veschillende services gedefenieerd.
+We then have the line `services:`, where the different services are defined.
 
-De eerste service die we hebben is `web`. Er zijn een paar belangijke dingen. 
-Als eerste de `ports`, dit is de port dat we gebruiken om onze website op te plaatsen.
-Dan hebben we de `depends_on, dit zorgt er dan weer voor dat de database sectie wrodt gestart voor dat de website wordt gestart.
+The first service we have is `web`. There are a few important things:  
+First, the `ports`, which is the port we use to host our website.  
+Then we have `depends_on`, which ensures that the database section is started before the website is started.
 
-De tweede service dat we hebben is de `mongo database`. Deze wordt ook weeral met een port duidelijk gedefenieerd.
+The second service we have is the `mongo database`. This is also clearly defined with a port.
