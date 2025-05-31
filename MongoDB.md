@@ -1,7 +1,7 @@
 # 1 MongoDB
 
 <p align="center">
-  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/MongoDB/mongoDB.jpeg" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);" />
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/mongoDB/MongoDB.jpeg" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);" />
 </p>
 
 ## 1.1 What is MongoDB?
