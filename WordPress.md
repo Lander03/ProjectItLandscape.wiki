@@ -1,8 +1,12 @@
-# 1 WordPress 🌐
+# 1 WordPress
+
+<p align="center">
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/WordPress/WordPress.jpg" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+</p>
 
 ---
 
-## 1.1 Why WordPress? 🤔
+## 1.1 Why WordPress?
 
 I chose WordPress because I like the name. I selected one that is well known and has a large community behin it. WordPress is also one of the most popular CMS (Content Management System) in the world, it is open source so it is free to use. WordPress is also very easy to use making it user friendly for both beginner, advanced developers and individuals of small companies. 💻 Because WordPress is so popular, there are already many plugins written that you can easily use in your project compeltely for free.
 
@@ -10,9 +14,9 @@ WordPress also has an impressive market share it powers more than 43.5% of all w
 
 ---
 
-## 1.2 The Main Concepts of WordPress 📚
+## 1.2 The Main Concepts of WordPress
 
-### The Functions ⚙️
+### The Functions
 
 WordPress offers the ability to customize page layouts from themes or custom template files. This allows you to bypass the default design of the website. There are many plugins available that provide functions like spam filters or login pages, this makes the usage much easier without knowing how to make those plugins yourself.knowledge.
 
@@ -20,7 +24,7 @@ WordPress also has a user management system that is build into it. This allows y
 
 ---
 
-### The Themes 🎨
+### The Themes
 
 WordPress also supports a lot of themes that can be easily installed and switched from via the Dashboard or the FTP. Themes can change the appearance and functionality of the site. You can get theme's for free, or you can pay for theme's(same with the plugins).
 
@@ -28,7 +32,7 @@ It is supper handy to know that there are thousands of free themes available, bu
 
 ---
 
-### The Plugins 🔌
+### The Plugins
 
 There are enormous amount of plugins available in the WordPress.org database. Just like the Themes, there are free and paid themes on WordPress. Some of the most popular plugins of WordPress are:
 
@@ -43,7 +47,7 @@ I also searched a bit in the plugin directory, and I found a plugin that in my o
 
 ---
 
-### The Widgets 📦
+### The Widgets
 
 Widgets in WordPress are small functionalities that can be added to the sidebar and footer of a website via drag and drop system. these widgets can contain text, images, links, and other content.
 There are a lot of usefull usages of widgets
@@ -59,13 +63,13 @@ The handy thing about widgets is that you can add them to your wbesite without w
 
 ---
 
-### The Gutenberg Editor ✏️
+### The Gutenberg Editor
 
 In the newer version of WordPress you can use the Gutenberg editor. It is a block based editor that makes creating pages and posts much easier. It is a lot like the drag and drop system of the widgets. It gives you much more control over the layout of your website/content. 🎭
 
 ---
 
-## 1.3 Popular Websites Using WordPress 🌟
+## 1.3 Popular Websites Using WordPress
 
 - Microsoft 💻
 - NASA 🚀
@@ -79,7 +83,7 @@ WordPress is flexible enough to power everything from small blogs to super large
 
 ---
 
-# 2 Using WordPress with Docker 🐳
+# 2 Using WordPress with Docker
 
 I chose to create a WordPress website with MySQL and PhpMyAdmin so you can see that I know what I'm doing.
 
@@ -87,7 +91,7 @@ Docker makes it super easy to run WordPress and all the necessary services in co
 
 ---
 
-## 2.1 Install Docker Compose 🛠️
+## 2.1 Install Docker Compose
 
 To use WordPress on Docker we need to first install Docker itself. If you have followed the previous Docker documentation, you already have it installed. If you did not, then go to this link and download it.
 
@@ -97,7 +101,7 @@ Docker Desktop is available for Windows, macOS, and Linux, so you can install it
 
 ---
 
-## 2.2 Installing and Reviewing Dependencies 📋
+## 2.2 Installing and Reviewing Dependencies
 
 We need to use 3 official images for this tutorial, the images I will use are:
 
@@ -115,7 +119,7 @@ These three services work together to create a fully functional WordPress instal
 
 ---
 
-## 2.3 Creating the yml file 📝
+## 2.3 Creating the yml file
 
 If you have installed Docker Desktop then you need to start it before we continue. We need to do that, beacuse otherwise the commands that we will use, they will not be recognised. After you have done that, you need to create a new yml file called:
 
@@ -191,7 +195,7 @@ If the command works fine you will eventually see this in your terminal. That me
 
 ---
 
-## 2.4 The URL in the Web Browser 🌐
+## 2.4 The URL in the Web Browser
 
 If you have done all of the steps above and the Docker container is running, then you need to go to this url where the docker is running:
 
@@ -209,15 +213,13 @@ Then a window like this wil open:
 In that view you can choose the language you want to use in WordPress. After that you need to follow the instructions on the screen to install WordPress. If that is done you need to log in with the username and password you set. If all of that worked correctly you will see a page like this appear:
 
 <p align="center">
-  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/WordPress/HomeWordpress.png
-  " width="700" />
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/WordPress/HomeWordpress.png" width="700" />
 </p>
-
 Now you can go to the pages tab on the left, then you clikc on **add page**. Now you can begin your journy for creating awesome websites!🎉
 
 ---
 
-## 2.5 How To Acces PhpMyAdmin 🔍
+## 2.5 How To Acces PhpMyAdmin
 
 If your WordPress server is correctly running, and you want to see and manage the database. You need to go to the url where PhpMyAdmin is running at. It will be this url if you copied the yml file from above, otherwise you need to check the yml file for the port.:
 
@@ -229,7 +231,7 @@ There you will need to log in with your username and password. Then you can edit
 
 ---
 
-## 2.6 Customizing and Developing WordPress 🎨
+## 2.6 Customizing and Developing WordPress
 
 Now that you have WordPress installed with Docker, you can start customizing your website. You can do this in some ways, but the most popular are these:
 
@@ -247,7 +249,7 @@ https://developer.wordpress.org
 
 ---
 
-## 2.7 The Benefits of WordPress with Docker 🚀
+## 2.7 The Benefits of WordPress with Docker
 
 Using WordPress with Docker has a lot of adventages:
 
@@ -259,11 +261,11 @@ Using WordPress with Docker has a lot of adventages:
 
 ---
 
-## 2.8 Troubleshooting 🔧
+## 2.8 Troubleshooting
 
 If you encounter any problem with your WordPress Docker installation, here are some common issues and solutions:
 
-### Cannot connect to the database 🗄️
+### Cannot connect to the database
 
 You need to check if the MySQL container is running with. You can do this with this command:
 
@@ -277,7 +279,7 @@ If the container is not running, you can try this:
 docker-compose up -d db
 ```
 
-### Permission problems with files 📁
+### Permission problems with files
 
 If you have issues with the file permissions, you can try this command:
 
@@ -287,7 +289,7 @@ chmod -R 777 ./
 
 Note: This command is not recommended for production environments due to security risks.
 
-### Stopping Docker containers 🛑
+### Stopping Docker containers
 
 When you are done working, you can stop the containers with this command:
 
@@ -303,17 +305,17 @@ docker-compose up -d
 
 ---
 
-# 3 Making My Own CV Website in WordPress 📄
+# 3 Making My Own CV Website in WordPress
 
 ---
 
-## 3.1 Setting Up Your CV Website 🚀
+## 3.1 Setting Up Your CV Website
 
 You first need to complete all the steps in the previous sections to install WordPress in Docker. Once you have WordPress up and running, we can proceed with creating a professional CV website.
 
 ---
 
-## 3.2 Creating Your First Page 📝
+## 3.2 Creating Your First Page
 
 To start building your CV website, you need to add a new page. You do this by:
 
@@ -332,7 +334,7 @@ After clicking it, you will see an empty page editor like this:
 
 ---
 
-## 3.3 Uploading Your CV as a PDF 📎
+## 3.3 Uploading Your CV as a PDF
 
 Now we need to give your page a title and upload your CV, we do that by:
 
@@ -357,7 +359,7 @@ Once you have added the File block, you need to:
 After it was a successful upload, you will see your CV displayed on the page like this:
 
 <p align="center">
-  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/WordPress/PDFImportThree.png.png" width="700" />
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/WordPress/PDFImportThree.png" width="700" />
 </p>
 
 ---
