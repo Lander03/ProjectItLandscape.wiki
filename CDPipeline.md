@@ -12,9 +12,9 @@ In this world of software development, a CI/CD pipeline is essential for automat
 
 ## 1.2 What is CI/CD?
 
-**Continuous Integration (CI)** or CI. This refers to the process of regularly merging code changes into a shared repository. That means that each change is automatically tested and built. This nesures that the integrating issues are identified super early.
+**Continuous Integration (CI)** or CI. This refers to the process of regularly merging code changes into a shared repository. That means that each change is automatically tested and built. This ensures that the integrating issues are identified super fast.
 
-**Continuous Deployment (CD)** or CD. This builds on CI by automatically deploying and validated changes to production environments without manual needs. This leads to faster delivery cycles and way more consistent releases.
+**Continuous Deployment (CD)** or CD. This builds on CI by automatically deploying and validating changes to production environments without manual needs. This leads to faster delivery cycles and way more consistent releases.
 
 In this documentation about CI/CD, we will make a CI/CD pipeline in Github. This pipeline will/ or can automatically build, test, and deploy a simple application whenever changes are made to the codebase.
 
@@ -22,7 +22,7 @@ In this documentation about CI/CD, we will make a CI/CD pipeline in Github. This
 
 ## 1.3 Why should you combine CI/CD with Docker?
 
-That is verry simple, docker is a powerful tool for containers that you can use in applications. This means that you can package your application and its dependencies into a portable container that can run anywhere. When CI/CD is combined with Docker, the build and deployment processes become automated. This leads to better and more consistend releases, faster delivery cycles and platform independence. Docker ensures that the application runs consistently across different environments. That also reduces the "it works on my machine" problem.
+That is very simple, docker is a powerful tool for containers that you can use in applications. This means that you can package your application and its dependencies into a portable container that can run anywhere. When CI/CD is combined with Docker, the build and deployment processes become automated. This leads to better and more consistent releases, faster delivery cycles and platform independence. Docker ensures that the application runs consistently across different environments. That also reduces the "it doesn't works on my machine" problem.
 
 ### The key benefits
 
@@ -60,7 +60,7 @@ If you have done all the things above, you are ready to set up a CI/CD pipeline 
 ## 2.1 Actions
 
 GitHub Actions are workflows that you can use to automate tasks in your GitHub repository. You can create workflows that build, test, and deploy your code whenever you push changes to your repository.
-If you ant to make one, you need to press the actions button on the top of the screen.
+If you want to make one, you need to press the actions button on the top of the screen.
 
 <p align="center">
   <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/PipelineCiCd/PipelineActionsSet.png" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
@@ -80,8 +80,8 @@ To create a wrokflow, you need to press the create a workflow yourself. This is 
 
 ## 2.3 Writing the Workflow File
 
-If you have followed the steps above, you will be in the editor to write your workflow file. This file is written in YAML format and defines the steps that GitHub Actions will take when you push changes to your repository.
-The yml that i made:
+If you have followed the steps above, you will be in the editor to write your workflow file. This file is written in YML format and defines the steps that GitHub Actions will take when you push changes to your repository.
+The yml that I made:
 
 ```yaml
 name: Build and Publish Docker Image
@@ -121,7 +121,7 @@ jobs:
         run: docker push ghcr.io/lander03/projectitlandscape:latest
 ```
 
-This YAML file defines a GitHub Actions workflow that builds and publishes a Docker image to the GitHub Container Registry (GHCR) whenever changes are pushed to the `main` branch or when manually triggered.
+This YML file defines a GitHub Actions workflow that builds and publishes a Docker image to the GitHub Container Registry (GHCR) whenever changes are pushed to the `main` branch or when manually triggered.
 
 ---
 
@@ -156,7 +156,7 @@ This YAML file defines a GitHub Actions workflow that builds and publishes a Doc
 
 ## 2.5 Saving and Committing the Workflow
 
-Once you made your workflow file, you will need to save and commit it to your repository. You can do that by pressing the green **Commit changes** button at the top right corner. You will then need to put amessage and commit again.
+Once you made your workflow file, you will need to save and commit it to your repository. You can do that by pressing the green **Commit changes** button at the top right corner. You will then need to put a message and commit again.
 
 <p align="center">
   <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/PipelineCiCd/PipelineActionSetYml.png" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
@@ -186,7 +186,7 @@ And then you will need to go to the Personal Access Tokens (classic) section.
   <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/PipelineCiCd/SettingsKey.png" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
 </p>
 
-Then you will need to generate a new token. You can do that by pressing the **Generate new token** button. Adn then you press on the **Generate new token (classic)** button.
+Then you will need to generate a new token. You can do that by pressing the **Generate new token** button. And then you press on the **Generate new token (classic)** button.
 
 <p align="center">
   <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/PipelineCiCd/GenerateNewToken.png" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
@@ -202,7 +202,7 @@ You can give your token a name, and set the expiration date. I would recommend t
   <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/PipelineCiCd/NewTokenInit.png" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
 </p>
 
-After that you will press on generate new token. Then you will see the token appear. You will need to copy this token and save it somewhere safe, because you will not be able to see it again.
+After that you have to press on generate new token. Then you will see the token appear. You will need to copy this token and save it somewhere safe, because you will not be able to see it again.
 
 ## 2.7 Adding the Token to GitHub Secrets
 
@@ -213,7 +213,7 @@ To use the token in your workflow, you will need to add it to your GitHub reposi
 </p>
 
 After that you will need to go to the secrets and variables section, and then to the actions section.
-In there you can choose to makee a **New repository secret**. You can do that by pressing the **New repository secret** button.
+In there you can choose to make a **New repository secret**. You can do that by pressing the **New repository secret** button.
 
 <p align="center">
   <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/PipelineCiCd/PipelineSecretsNew.png" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
