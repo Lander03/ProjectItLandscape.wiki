@@ -10,7 +10,6 @@ MongoDB is a source-available, cross-platform, document-oriented database progra
 
 MongoDB has become increasingly popular. Since its release in 2009, MongoDB has grown to become one of the most widely used NoSQL databases worldwide.
 
-
 ---
 
 ## 1.2 The three main components of MongoDB
@@ -21,7 +20,7 @@ Within MongoDB, there are three very important essential components:
   A document is the basic unit of data in MongoDB. It's similar to a row in SQL but more flexible, as it can store complex hierarchical data structures.
 
 - **Collections** 📁  
-  Collections are groups of documents. You can think of them as tables in SQL databases, but without a fixed schema.
+  Collections are groups of documents. You can think of them as tables in SQL databases, but without a fixed schedule.
 
 - **Database** 💾  
   A database is a physical container for collections. Each database has its own set of files on the file system.
@@ -32,7 +31,7 @@ Within MongoDB, there are three very important essential components:
 
 ### ✅ Advantages
 
-✔ **Flexible Schema** – Adapt to changing data requirements without downtime  
+✔ **Flexible schedule** – Adapt to changing data requirements without downtime  
 ✔ **Scalability** – Easily scale horizontally across multiple servers  
 ✔ **High Performance** – Built-in support for sharding and load balancing  
 ✔ **Rich Queries** – Powerful query language for complex data operations
@@ -144,7 +143,7 @@ docker ps
 | `docker stop mongodb`    | Stops the MongoDB container with the name mongodb                       |
 | `docker start mongodb`   | This is to start a stopped MongoDb container                            |
 | `docker restart mongodb` | This is to restart a MongoDB container                                  |
-| `docker rm mongodb`      | This command delete's a MongoDB container                               |
+| `docker rm mongodb`      | This command deletes a MongoDB container                               |
 | `docker logs mongodb`    | Shows the logs of the MongoDB container                                 |
 
 <p align="center">
@@ -194,7 +193,7 @@ services:
       - mongodb
 ```
 
-And you need to make sure that the MongoDB service has an enviroment varible:
+And you need to make sure that the MongoDB service has an enviroment variable:
 
 ```yaml
 mongodb:
@@ -213,7 +212,7 @@ docker-compose up -d
 
 Then, if you did all above, you can access Mongo Express by going to `http://localhost:8081` in your browser.
 
-If you go to the localohst in your browser, you will need to login with the credentials you set in the docker-compose.yml file, which are `admin` as username and `pass` as password.
+If you go to the localhost in your browser, you will need to login with the credentials you set in the docker-compose.yml file, which are `admin` as username and `pass` as password.
 
 <p align="center">
   <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/mongoDB/MongoDbLogin.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
@@ -228,7 +227,7 @@ If you go to the localohst in your browser, you will need to login with the cred
 
 # 5.1 Making back-ups
 
-If you are using a Database in a project, or something else. It is always verry important to make back-ups of your database. I will explain how to do that in this section.
+If you are using a Database in a project, or something else. It is always very important to make back-ups of your database. I will explain how to do that in this section.
 
 You can make a back-up of your database by using the `mongodump` command in the docker compose terminal. This command will create a dump of your database, which you can then use to restore your database later on.
 
@@ -236,7 +235,7 @@ You can make a back-up of your database by using the `mongodump` command in the 
 docker exec mongodb mongodump --username root --password example --authenticationDatabase admin --out /data/backup
 ```
 
-After that we will need to run 1 more command, this one is to write the dump to a folder on you own device.
+After that we will need to run 1 more command, this one is to write the dump to a folder on your own device.
 
 ```bash
 docker cp mongodb:/data/backup ./backup
