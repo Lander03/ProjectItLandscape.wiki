@@ -63,7 +63,7 @@ Within MongoDB, there are three very important essential components:
 
 ---
 
-# Installation and Setup of MongoDB 🛠️
+# Installation and Setup of MongoDB
 
 ## 2.1 Starting MongoDB with Docker Compose
 
@@ -133,7 +133,7 @@ docker ps
   <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/mongoDB/MongoDbStartCommands.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
 </p>
 
-# Docker Commands for MongoDB 🐳
+# Docker Commands for MongoDB
 
 ## 3.1 Common MongoDB Commands
 
@@ -170,7 +170,7 @@ docker ps
   <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/mongoDB/DockerLogs.png" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
 </p>
 
-# Installation of management tools 🛠️
+# Installation of management tools
 
 ## 4.1 Mongo Express
 
@@ -223,7 +223,7 @@ If you go to the localhost in your browser, you will need to login with the cred
 
 ---
 
-# Database Management with MongoDB 🗄️
+# Database Management with MongoDB
 
 # 5.1 Making back-ups
 
