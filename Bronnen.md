@@ -1,7 +1,7 @@
 # 📚 Sources
 
 <p align="center">
-  <img src="fotos/Bronnen/Bronnen.jpg" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Bronnen/Bronnen.jpg" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
 </p>
 
 ## Introduction
