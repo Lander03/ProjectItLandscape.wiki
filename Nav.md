@@ -1,7 +1,7 @@
 # 🧭 IT Landscape Navigation
 
 <p align="center">
-  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Navigation/Navigation.jpg" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+  <img src="fotos/Navigation/Navigation.jpg" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
 </p>
 
 ## Introduction
@@ -63,7 +63,7 @@ This page serves as the main navigation hub for all topics covered in this IT La
 | **WordPress with Docker** | [WordPress + Docker](WordPress#2-using-wordpress-with-docker)              | Running WordPress in Docker containers       |
 | **Installation**          | [WordPress Setup](WordPress#21-install-docker-compose)                     | Installing Docker Compose for WordPress      |
 | **Dependencies**          | [Required Components](WordPress#22-installing-and-reviewing-dependencies)  | Setting up WordPress, MySQL, and PhpMyAdmin  |
-| **Docker Compose**        | [YAML Configuration](WordPress#23-creating-the-yml-file)                   | Creating the docker-compose.yml file         |
+| **Docker Compose**        | [YML Configuration](WordPress#23-creating-the-yml-file)                    | Creating the docker-compose.yml file         |
 | **Access WordPress**      | [Browser Access](WordPress#24-the-url-in-the-web-browser)                  | Accessing WordPress in your browser          |
 | **PhpMyAdmin**            | [Database Access](WordPress#25-how-to-acces-phpmyadmin)                    | Managing database through PhpMyAdmin         |
 | **Customization**         | [Customizing WordPress](WordPress#26-customizing-and-developing-wordpress) | Developing and customizing WordPress         |
@@ -84,7 +84,6 @@ This page serves as the main navigation hub for all topics covered in this IT La
 | **What is MongoDB**     | [MongoDB Basics](mongoDb#11-what-is-mongodb)                            | Understanding MongoDB fundamentals              |
 | **Core Components**     | [Main Components](mongoDb#12-the-three-main-components-of-mongodb)      | Documents, Collections, and Databases explained |
 | **Why Use MongoDB**     | [MongoDB Benefits](mongoDb#13-why-use-mongodb)                          | Advantages and disadvantages of MongoDB         |
-| **Timeline**            | [MongoDB History](mongoDb#mongodb-timeline)                             | Version history and key features                |
 | **Installation Setup**  | [Docker Compose Setup](mongoDb#21-starting-mongodb-with-docker-compose) | Creating docker-compose.yml for MongoDB         |
 | **Starting Containers** | [Container Management](mongoDb#22-starting-the-mongodb-container)       | Running MongoDB with Docker commands            |
 | **Docker Commands**     | [Essential Commands](mongoDb#31-common-mongodb-commands)                | Most important MongoDB Docker commands          |
@@ -106,7 +105,7 @@ This page serves as the main navigation hub for all topics covered in this IT La
 | **Setup Process**         | [Pipeline Setup](CDPipeline#2-setting-up-a-cicd-pipeline-in-github)     | Creating your first CI/CD pipeline              |
 | **Actions Interface**     | [GitHub Actions](CDPipeline#21-actions)                                 | Navigating the GitHub Actions interface         |
 | **Creating Workflows**    | [Workflow Creation](CDPipeline#22-creating-a-workflow)                  | Building custom workflow files                  |
-| **YAML Configuration**    | [Workflow File](CDPipeline#23-writing-the-workflow-file)                | Writing and understanding YAML workflows        |
+| **YML Configuration**     | [Workflow File](CDPipeline#23-writing-the-workflow-file)                | Writing and understanding YML workflows         |
 | **Workflow Components**   | [Component Breakdown](CDPipeline#24-workflow-components-breakdown)      | Understanding workflow structure and steps      |
 | **Saving Workflows**      | [Commit Changes](CDPipeline#25-saving-and-committing-the-workflow)      | Saving and committing workflow files            |
 | **Access Tokens**         | [Personal Access Token](CDPipeline#26-personal-acces-token)             | Setting up authentication tokens                |
