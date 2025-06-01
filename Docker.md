@@ -222,7 +222,7 @@ I will go over these 4 commands for you. I say 4 because we have already covered
 
 ---
 
-## 3.2 Docker Hub 🌐
+## 3.2 Docker Hub
 
 Docker Hub is a platform where you can store and share your own Docker images with others. You can also download and use images from others. To use Docker Hub, you need to create an account first. After that, you can upload your own images and download images from others.
 
