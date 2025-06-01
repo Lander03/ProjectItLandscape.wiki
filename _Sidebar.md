@@ -2,7 +2,7 @@
 
 ### Core Documentation
 * [🏠 Home](Home)
-* [🧭 Navigation](Navigatie)
+* [🧭 Navigation](Nav)
 * [🐳 Docker](Docker)
 * [🌐 WordPress](WordPress)
 * [🗄️ MongoDB](mongoDb)
