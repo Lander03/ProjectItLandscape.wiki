@@ -62,8 +62,8 @@ For Windows, we use **Docker Desktop**.
 
 Docker Desktop can be installed in two ways:
 
-1. Via the Installer
-2. Via the Console
+1. Done by the Installer
+2. Done by the Console
 
 Both methods are explained below.
 
@@ -80,7 +80,7 @@ Click the link and then click **Download Docker Desktop**.
 
 ---
 
-## 2.2 Installation via the Installer
+## 2.2 Installation done by the Installer
 
 Make sure you have downloaded the Docker Desktop installer before you begin.
 
@@ -98,7 +98,7 @@ Make sure you have downloaded the Docker Desktop installer before you begin.
 
 ---
 
-## 2.3 Installation via the Console
+## 2.3 Installation sone by the Console
 
 For this method, you also need to download the Docker Desktop installer first.
 
@@ -112,15 +112,15 @@ For this method, you also need to download the Docker Desktop installer first.
    ```
 
 3. Execute this command to install Docker Desktop:  
-   Via the Terminal:
+   Done by the Terminal:
    ```sh
    "Docker Desktop Installer.exe" install
    ```
-   Via PowerShell:
+   Done by PowerShell:
    ```sh
    Start-Process 'Docker Desktop Installer.exe' -Wait install
    ```
-   Via the Windows Command Prompt:
+   Done by the Windows Command Prompt:
    ```sh
    start /w "" "Docker Desktop Installer.exe" install
    ```
@@ -486,7 +486,7 @@ docker container stats
 As we all know by now, we need a Dockerfile to build a Docker container, or more accurately, an image. But what exactly is a Dockerfile?  
 Let me explain it clearly. A Dockerfile is essentially a text document containing instructions for building Docker images. It's like a recipe for creating a Docker image. Docker will automatically read this file and execute the instructions to build a Docker image. So, it's like a script, but for Docker.
 
-We were tasked with creating our own Dockerfile. I created a simple Dockerfile with a Python file. What this does is display "Hello World" on the website.
+We were tasked with creating our own Dockerfile. I created a simple Dockerfile with a Python file. What this does is, it displays "Hello World" on the website.
 
 <p align="center">
   <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Docker/dockerfile.png" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
@@ -564,7 +564,7 @@ This sets the command to be executed when the container starts. In this case, it
 
 ## 5.1 What is Docker Compose?
 
-Docker Compose is essentially a tool that helps you manage and configure multiple Docker containers. Docker Compose consists of a YAML file where the configuration of the containers is defined.  
+Docker Compose is essentially a tool that helps you manage and configure multiple Docker containers. Docker Compose consists of a YML file where the configuration of the containers is defined.  
 You can do a lot with Docker Compose; here are a few examples:
 
 - You can define and configure multiple containers.
