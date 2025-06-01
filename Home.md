@@ -32,5 +32,5 @@ Do you need to jump to a specific section? You can use these quick links:
 <p align="center">
   <strong>Created by Lander Cuypers</strong><br>
   <em>Programming Graduate Student at UCLL</em><br>
-  <em>IT Landscape Course - 2024</em>
+  <em>IT Landscape Course - 2025</em>
 </p>
