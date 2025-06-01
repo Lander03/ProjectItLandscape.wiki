@@ -8,9 +8,9 @@
 
 ## 1.1 Why WordPress?
 
-I chose WordPress because I like the name. I selected one that is well known and has a large community behin it. WordPress is also one of the most popular CMS (Content Management System) in the world, it is open source so it is free to use. WordPress is also very easy to use making it user friendly for both beginner, advanced developers and individuals of small companies. 💻 Because WordPress is so popular, there are already many plugins written that you can easily use in your project compeltely for free.
+I chose WordPress because I like the name. I selected one that is well known and has a large community bein it. WordPress is also one of the most popular CMS (Content Management System) in the world, it is open source so it is free to use. WordPress is also very easy to use making it user friendly for both beginner, advanced developers and individuals of small companies. 💻 Because WordPress is so popular, there are already many plugins written that you can easily use in your project completely for free.
 
-WordPress also has an impressive market share it powers more than 43.5% of all websites on the internet! 🚀 This means there is always of support available if you have questions or any problems with installing or errors.
+WordPress also has an impressive market share it powers more than 43.5% of all websites on the internet! 🚀 This means there is always support available if you have questions or any problems with installing or errors.
 
 ---
 
@@ -18,7 +18,7 @@ WordPress also has an impressive market share it powers more than 43.5% of all w
 
 ### The Functions
 
-WordPress offers the ability to customize page layouts from themes or custom template files. This allows you to bypass the default design of the website. There are many plugins available that provide functions like spam filters or login pages, this makes the usage much easier without knowing how to make those plugins yourself.knowledge.
+WordPress offers the ability to customize page layouts from themes or custom template files. This allows you to bypass the default design of the website. There are many plugins available that provide functions like spam filters or login pages, this makes the usage much easier without knowing how to make those plugins yourself.
 
 WordPress also has a user management system that is build into it. This allows you to have multiple authors and administrators with different acces levels to each of them. This usage is perfect for larger websites with multiple contributors. 👥
 
@@ -26,15 +26,15 @@ WordPress also has a user management system that is build into it. This allows y
 
 ### The Themes
 
-WordPress also supports a lot of themes that can be easily installed and switched from via the Dashboard or the FTP. Themes can change the appearance and functionality of the site. You can get theme's for free, or you can pay for theme's(same with the plugins).
+WordPress also supports a lot of themes that can be easily installed and switched from via the Dashboard or the FTP. Themes can change the appearance and functionality of the site. You can get themes for free, or you can pay for themes(same with the plugins).
 
-It is supper handy to know that there are thousands of free themes available, but there are also premium themes that often offer more features and better support. The positive side of a theme is that a good theme can make your website look professional without having to have trobbles with the code. ✨
+It is super handy to know that there are thousands of free themes available, but there are also premium themes that often offer more features and better support. The positive side of a theme is that a good theme can make your website look professional without having to have troubles with the code. ✨
 
 ---
 
 ### The Plugins
 
-There are enormous amount of plugins available in the WordPress.org database. Just like the Themes, there are free and paid themes on WordPress. Some of the most popular plugins of WordPress are:
+There are enormous amounts of plugins available in the WordPress.org database. Just like the Themes, there are free and paid themes on WordPress. Some of the most popular plugins of WordPress are:
 
 - [Elementor Website Builder](https://wordpress.org/plugins/elementor/)
 - [Automatic YouTube Gallery](https://wordpress.org/plugins/automatic-youtube-gallery/)
@@ -49,23 +49,23 @@ I also searched a bit in the plugin directory, and I found a plugin that in my o
 
 ### The Widgets
 
-Widgets in WordPress are small functionalities that can be added to the sidebar and footer of a website via drag and drop system. these widgets can contain text, images, links, and other content.
+Widgets in WordPress are small functionalities that can be added to the sidebar and footer of a website by drag and drop system. these widgets can contain text, images, links, and other content.
 There are a lot of usefull usages of widgets
 
-- A sreach bar
+- A search bar
 - Recent posts
 - Recent comments
 - Categories
 - Archives
 - .....
 
-The handy thing about widgets is that you can add them to your wbesite without writing a single line of code. So it is a simple way to customize your website so it suits your needs. 🧩
+The handy thing about widgets is that you can add them to your wbesite without writing a single line of code. So it is a simple way to customize your website that it suits your needs. 🧩
 
 ---
 
 ### The Gutenberg Editor
 
-In the newer version of WordPress you can use the Gutenberg editor. It is a block based editor that makes creating pages and posts much easier. It is a lot like the drag and drop system of the widgets. It gives you much more control over the layout of your website/content. 🎭
+In the latest version of WordPress you can use the Gutenberg editor. It is a block based editor that makes creating pages and posts much easier. It is a lot like the drag and drop system of the widgets. It gives you much more control over the layout of your website/content. 🎭
 
 ---
 
@@ -87,7 +87,7 @@ WordPress is flexible enough to power everything from small blogs to super large
 
 I chose to create a WordPress website with MySQL and PhpMyAdmin so you can see that I know what I'm doing.
 
-Docker makes it super easy to run WordPress and all the necessary services in containers therefor making installations and management much easier. 🧪
+Docker makes it super easy to run WordPress and all the necessary services in containers therefore making installations and management much easier. 🧪
 
 ---
 
@@ -121,7 +121,7 @@ These three services work together to create a fully functional WordPress instal
 
 ## 2.3 Creating the yml file
 
-If you have installed Docker Desktop then you need to start it before we continue. We need to do that, beacuse otherwise the commands that we will use, they will not be recognised. After you have done that, you need to create a new yml file called:
+If you have installed Docker Desktop then you need to start it before we continue. We need to do that, because otherwise the commands that we will use, they will not be recognised. After you have done that, you need to create a new yml file called:
 
 ```sh
 docker-compose.yml
@@ -215,7 +215,7 @@ In that view you can choose the language you want to use in WordPress. After tha
 <p align="center">
   <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/WordPress/HomeWordpress.png" width="700" />
 </p>
-Now you can go to the pages tab on the left, then you clikc on **add page**. Now you can begin your journy for creating awesome websites!🎉
+Now you can go to the pages tab on the left, then you click on **add page**. Now you can begin your journey for creating awesome websites!🎉
 
 ---
 
@@ -253,9 +253,9 @@ https://developer.wordpress.org
 
 Using WordPress with Docker has a lot of adventages:
 
-1. **Isolation**: Each service runs in its own container, so they do not affect each other. 🧪
+1. **Isolation**: Each service runs in it's own container, so they do not affect each other. 🧪
 2. **Portability**: You can easily move your entire development environment to another computer or device. 🧳
-3. **Version control**: You can use specific versions of WordPress, MySQL, and PhpMyAdmin in you containers. 🔄
+3. **Version control**: You can use specific versions of WordPress, MySQL, and PhpMyAdmin in your containers. 🔄
 4. **Scalability**: It is easy to scale for larger projects. 📈
 5. **Quick setup**: With one command you can set up a fully functioning WordPress environment/website. ⚡
 
