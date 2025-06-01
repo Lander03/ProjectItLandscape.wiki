@@ -1,9 +1,9 @@
 # 🧭 IT Landscape Navigation
 
-<p align="center">
-  <img src="fotos/Navigation/Navigation.jpg" width="500" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
-</p>
 
+<p align="center">
+  <img src="https://github.com/Lander03/ProjectItLandscape/raw/master/Navigation/Navigation.jpg" width="700" style="border-radius: 15px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);"/>
+</p>
 ## Introduction
 
 This page serves as the main navigation hub for all topics covered in this IT Landscape project. Use the links below to jump directly to specific sections or documents.
